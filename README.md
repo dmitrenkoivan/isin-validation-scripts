@@ -12,3 +12,9 @@ Short, self-contained, single-file **ISO 6166 ISIN** validators in 8 languages/f
 | C++ | `isin_validator.cpp` | `g++ -std=c++17 isin_validator.cpp -o isin_validator && ./isin_validator US0378331005` |
 | Java | `IsinValidator.java` | `java IsinValidator.java US0378331005` (JDK 11+) |
 | VBA (Excel) | `IsinValidator.bas` | Import into Excel VBA (`Alt+F11`) and use `=IsValidISIN(A1)` |
+
+## Related Projects
+
+- [isin-validator](https://github.com/dmitrenkoivan/isin-validator) — Full Python package, CLI & unit tests for ISO 6166 ISIN validation
+- [iban-validator](https://github.com/dmitrenkoivan/iban-validator) — Full Python package, CLI & unit tests for ISO 13616 IBAN validation (91 countries)
+- [iban-validation-scripts](https://github.com/dmitrenkoivan/iban-validation-scripts) — Minimal IBAN validators in 8 languages
