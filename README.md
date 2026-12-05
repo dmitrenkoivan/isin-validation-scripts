@@ -19,3 +19,7 @@ Short, self-contained, single-file **ISO 6166 ISIN** validators in 8 languages/f
 - [isin-validator](https://github.com/dmitrenkoivan/isin-validator) — Full Python package, CLI & unit tests for ISO 6166 ISIN validation
 - [iban-validator](https://github.com/dmitrenkoivan/iban-validator) — Full Python package, CLI & unit tests for ISO 13616 IBAN validation (91 countries)
 - [iban-validation-scripts](https://github.com/dmitrenkoivan/iban-validation-scripts) — Minimal IBAN validators in 8 languages
+
+## License & Legal Notice
+
+Released under the [MIT License](./LICENSE). Implements the public ISO 6166 check-digit algorithm without redistributing any proprietary ANNA or ISO databases. Provided as-is for engineering and reference use.
