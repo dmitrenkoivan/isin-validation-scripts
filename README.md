@@ -1,6 +1,6 @@
 # ISIN Validation Scripts (Multi-Language Collection)
 
-Short, self-contained, single-file **ISO 6166 ISIN** validators in 8 languages/formats. Each file implements the same strict ASCII format check and Luhn mod-10 check-digit algorithm.
+Short, self-contained, single-file **ISO 6166 ISIN** validators in 9 languages/formats. Each file implements the same strict ASCII format check and Luhn mod-10 check-digit algorithm.
 
 | Language / Format | File | How to Run |
 |---|---|---|
@@ -19,7 +19,7 @@ Short, self-contained, single-file **ISO 6166 ISIN** validators in 8 languages/f
 - [isin-enricher](https://github.com/dmitrenkoivan/isin-enricher) — Live ISIN enrichment via OpenFIGI & GLEIF APIs (no local database)
 - [isin-validator](https://github.com/dmitrenkoivan/isin-validator) — Full Python package, CLI & unit tests for ISO 6166 ISIN validation
 - [iban-validator](https://github.com/dmitrenkoivan/iban-validator) — Full Python package, CLI & unit tests for ISO 13616 IBAN validation (91 countries)
-- [iban-validation-scripts](https://github.com/dmitrenkoivan/iban-validation-scripts) — Minimal IBAN validators in 8 languages
+- [iban-validation-scripts](https://github.com/dmitrenkoivan/iban-validation-scripts) — Minimal IBAN validators in 9 languages
 
 ## License & Legal Notice
 
