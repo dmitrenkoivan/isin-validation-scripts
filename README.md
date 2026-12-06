@@ -11,6 +11,7 @@ Short, self-contained, single-file **ISO 6166 ISIN** validators in 8 languages/f
 | C# | `IsinValidator.cs` | `dotnet script` / `csc` or paste into a console project |
 | C++ | `isin_validator.cpp` | `g++ -std=c++17 isin_validator.cpp -o isin_validator && ./isin_validator US0378331005` |
 | Java | `IsinValidator.java` | `java IsinValidator.java US0378331005` (JDK 11+) |
+| Go | `isin_validator.go` | `go run isin_validator.go US0378331005` |
 | VBA (Excel) | `IsinValidator.bas` | Import into Excel VBA (`Alt+F11`) and use `=IsValidISIN(A1)` |
 
 ## Related Projects
