@@ -21,6 +21,8 @@ Short, self-contained, single-file **ISO 6166 ISIN** validators in 9 languages/f
 - [iban-validator](https://github.com/dmitrenkoivan/iban-validator) — Full Python package, CLI & unit tests for ISO 13616 IBAN validation (91 countries)
 - [iban-validation-scripts](https://github.com/dmitrenkoivan/iban-validation-scripts) — Minimal IBAN validators in 9 languages
 - [iban-bank-lookup](https://github.com/dmitrenkoivan/iban-bank-lookup) — Live IBAN bank/BIC/EDRPOU lookup via OpenIBAN & NBU (`bank.gov.ua`)
+- [ua-bank-lookup](https://github.com/dmitrenkoivan/ua-bank-lookup) — Live Ukrainian bank lookup via NBU (`bank.gov.ua`)
+- [nbu-fx-rates](https://github.com/dmitrenkoivan/nbu-fx-rates) — Live NBU (`bank.gov.ua`) official exchange rates importer (EN/UA)
 
 ## License & Legal Notice
 
