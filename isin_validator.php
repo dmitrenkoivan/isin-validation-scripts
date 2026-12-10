@@ -1,4 +1,6 @@
 <?php
+// Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/isin-validation-scripts)
+// SPDX-License-Identifier: Apache-2.0
 declare(strict_types=1);
 
 /**

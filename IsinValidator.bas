@@ -1,4 +1,6 @@
 Attribute VB_Name = "IsinValidator"
+' Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/isin-validation-scripts)
+' SPDX-License-Identifier: Apache-2.0
 Option Explicit
 
 ' Validate an ISIN according to ISO 6166.

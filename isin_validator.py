@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/isin-validation-scripts)
+# SPDX-License-Identifier: Apache-2.0
 """Single-file ISO 6166 ISIN validator."""
 
 import re

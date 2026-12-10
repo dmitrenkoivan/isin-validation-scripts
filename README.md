@@ -26,4 +26,4 @@ Short, self-contained, single-file **ISO 6166 ISIN** validators in 9 languages/f
 
 ## License & Legal Notice
 
-Released under the [MIT License](./LICENSE). Implements the public ISO 6166 check-digit algorithm without redistributing any proprietary ANNA or ISO databases. Provided as-is for engineering and reference use.
+Released under the [Apache-2.0 License](./LICENSE) (see [NOTICE](./NOTICE) for required attribution to Ivan Dmytrenko and this repository). Implements the public ISO 6166 check-digit algorithm without redistributing any proprietary ANNA or ISO databases. Provided as-is for engineering and reference use.

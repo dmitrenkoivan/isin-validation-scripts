@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Ivan Dmytrenko (https://github.com/dmitrenkoivan/isin-validation-scripts)
+// SPDX-License-Identifier: Apache-2.0
 import java.util.Locale;
 import java.util.regex.Pattern;
 
